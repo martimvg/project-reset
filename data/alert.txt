@@ -1,0 +1,11 @@
+## Check at 2026-11-30T11:06:42+00:00
+
+- Sources read: 66 of 98
+- Open entry-level London roles: 37
+- New this run: 0
+- Sources broken (3+ failures in a row): 33
+
+### Newly broken sources
+
+- Sixth Street (workday): httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://sixthstreet.wd1.myworkdayjobs.com/wday/cxs/sixthstreet/sixthstreetcareers/jobs'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
