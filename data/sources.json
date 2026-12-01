@@ -1,7 +1,7 @@
 {
  "abn-amro": {
   "careers_url": "https://www.abnamro.com/en/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "abn-amro",
   "name": "ABN AMRO",
@@ -15,7 +15,7 @@
  },
  "access-capital-partners": {
   "careers_url": "https://www.access-capital-partners.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "access-capital-partners",
   "name": "Access Capital Partners",
@@ -29,7 +29,7 @@
  },
  "aib": {
   "careers_url": "https://aib.ie/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "aib",
   "name": "AIB",
@@ -43,7 +43,7 @@
  },
  "alantra": {
   "careers_url": "https://www.alantra.com/careers/",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "alantra",
   "name": "Alantra",
@@ -56,7 +56,7 @@
   "system": "browser"
  },
  "alba-infra-partners": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "not found",
   "id": "alba-infra-partners",
   "name": "Alba Infra Partners",
@@ -66,7 +66,7 @@
   "system": null
  },
  "alixpartners": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "name guess",
   "id": "alixpartners",
   "name": "AlixPartners",
@@ -79,13 +79,13 @@
  },
  "allia-candc": {
   "careers_url": "https://www.allia.org.uk/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "allia-candc",
   "name": "Allia C&C",
   "note": "no known hiring system found; reading the page in the browser",
   "params": {
-   "url": "https://allia.org.uk/"
+   "url": "https://www.allia.org.uk/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.26:1796103340.868"
   },
   "sector": "Middle Market",
   "segment": "IB",
@@ -93,7 +93,7 @@
  },
  "alvarez-and-marsal": {
   "careers_url": "https://www.alvarezandmarsal.com/careers",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "alvarez-and-marsal",
   "name": "Alvarez & Marsal",
@@ -107,7 +107,7 @@
  },
  "ardea-partners": {
   "careers_url": "https://www.ardeapartners.com/",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "ardea-partners",
   "name": "Ardea Partners",
@@ -121,7 +121,7 @@
  },
  "ardian": {
   "careers_url": "https://www.ardian.com/join-us",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "ardian",
   "name": "Ardian",
@@ -137,7 +137,7 @@
  },
  "ares-management": {
   "careers_url": "https://www.aresmgmt.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "ares-management",
   "name": "Ares Management",
@@ -150,7 +150,7 @@
   "system": "browser"
  },
  "arkap-and-co": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "not found",
   "id": "arkap-and-co",
   "name": "arKap & Co",
@@ -161,7 +161,7 @@
  },
  "astorg": {
   "careers_url": "https://www.astorg.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "astorg",
   "name": "Astorg",
@@ -175,7 +175,7 @@
  },
  "atlas-holdings": {
   "careers_url": "https://www.atlasholdingsllc.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "atlas-holdings",
   "name": "Atlas Holdings",
@@ -189,7 +189,7 @@
  },
  "augusta-and-co": {
   "careers_url": "https://www.augustaco.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "augusta-and-co",
   "name": "Augusta & Co",
@@ -203,7 +203,7 @@
  },
  "baird": {
   "careers_url": "https://www.bairdcareers.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "baird",
   "name": "Baird",
@@ -217,7 +217,7 @@
  },
  "balurca-advisory": {
   "careers_url": "https://www.balurca.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "balurca-advisory",
   "name": "Balurca Advisory",
@@ -231,7 +231,7 @@
  },
  "bank-of-america": {
   "careers_url": "https://campus.bankofamerica.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "bank-of-america",
   "name": "Bank of America",
@@ -249,7 +249,7 @@
  },
  "barclays": {
   "careers_url": "https://search.jobs.barclays/",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "barclays",
   "name": "Barclays",
@@ -264,7 +264,7 @@
   "system": "workday"
  },
  "bbva": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "bbva",
   "name": "BBVA",
@@ -280,7 +280,7 @@
  },
  "bda-partners": {
   "careers_url": "https://www.bdapartners.com/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "bda-partners",
   "name": "BDA Partners",
@@ -291,7 +291,7 @@
  },
  "bdo-global": {
   "careers_url": "https://www.bdo.co.uk/en-gb/careers/students-and-graduates",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "bdo-global",
   "name": "BDO Global",
@@ -304,7 +304,7 @@
   "system": "browser"
  },
  "bean-partners": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "not found",
   "id": "bean-partners",
   "name": "Bean Partners",
@@ -315,7 +315,7 @@
  },
  "bellwether": {
   "careers_url": "https://www.bellwetherpartners.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "bellwether",
   "name": "Bellwether",
@@ -328,7 +328,7 @@
   "system": "browser"
  },
  "berenberg": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "berenberg",
   "name": "Berenberg",
@@ -343,7 +343,7 @@
  },
  "bgf": {
   "careers_url": "https://www.bgf.co.uk/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "bgf",
   "name": "BGF",
@@ -357,7 +357,7 @@
  },
  "blackstone": {
   "careers_url": "https://www.blackstone.com/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "blackstone",
   "name": "Blackstone",
@@ -371,7 +371,7 @@
  },
  "bmo-capital-markets": {
   "careers_url": "https://jobs.bmo.com/",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "bmo-capital-markets",
   "name": "BMO Capital Markets",
@@ -386,7 +386,7 @@
  },
  "bnp-paribas": {
   "careers_url": "https://group.bnpparibas/en/careers/all-job-offers",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "bnp-paribas",
   "name": "BNP Paribas",
@@ -400,7 +400,7 @@
  },
  "bregal-milestone": {
   "careers_url": "https://www.bregalmilestone.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "bregal-milestone",
   "name": "Bregal Milestone",
@@ -413,7 +413,7 @@
   "system": "browser"
  },
  "btg-pactual": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "name guess",
   "id": "btg-pactual",
   "name": "BTG Pactual",
@@ -426,7 +426,7 @@
  },
  "btig": {
   "careers_url": "https://www.btig.com/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "btig",
   "name": "BTIG",
@@ -440,21 +440,22 @@
  },
  "campbell-lutyens": {
   "careers_url": "https://www.campbell-lutyens.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "campbell-lutyens",
   "name": "Campbell Lutyens",
-  "note": "no known hiring system found; reading the page in the browser",
+  "note": "",
   "params": {
-   "url": "https://campbell-lutyens.com/careers"
+   "host": "icbpjb.fa.ocs.oraclecloud.com",
+   "site": "LazardProfessionalCareers"
   },
   "sector": "Middle Market",
   "segment": "IB",
-  "system": "browser"
+  "system": "oracle"
  },
  "canaccord-genuity": {
   "careers_url": "https://www.canaccordgenuity.com/careers/",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "canaccord-genuity",
   "name": "Canaccord Genuity",
@@ -468,7 +469,7 @@
  },
  "capital-d": {
   "careers_url": "https://www.capitald.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "capital-d",
   "name": "Capital D",
@@ -482,7 +483,7 @@
  },
  "capvest": {
   "careers_url": "https://www.capvest.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "capvest",
   "name": "CapVest",
@@ -496,7 +497,7 @@
  },
  "cdandr": {
   "careers_url": "https://www.cdr.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "cdandr",
   "name": "CD&R",
@@ -510,7 +511,7 @@
  },
  "centerview-partners": {
   "careers_url": "https://www.centerviewpartners.com/careers",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "centerview-partners",
   "name": "Centerview Partners",
@@ -523,7 +524,7 @@
   "system": "browser"
  },
  "cibc": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "cibc",
   "name": "CIBC",
@@ -539,7 +540,7 @@
  },
  "cicc": {
   "careers_url": "https://en.cicc.com/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "cicc",
   "name": "CICC",
@@ -553,7 +554,7 @@
  },
  "citi": {
   "careers_url": "https://jobs.citi.com/",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "citi",
   "name": "Citi",
@@ -569,7 +570,7 @@
  },
  "citic-clsa": {
   "careers_url": "https://www.clsa.com/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "citic-clsa",
   "name": "CITIC CLSA",
@@ -585,7 +586,7 @@
  },
  "clairfield": {
   "careers_url": "https://www.clairfield.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "clairfield",
   "name": "Clairfield",
@@ -599,7 +600,7 @@
  },
  "clearwater": {
   "careers_url": "https://www.clearwatercf.com/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "clearwater",
   "name": "Clearwater",
@@ -614,7 +615,7 @@
  },
  "climate-investment": {
   "careers_url": "https://climateinvestment.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "climate-investment",
   "name": "Climate Investment",
@@ -628,7 +629,7 @@
  },
  "collingwood": {
   "careers_url": "https://www.collingwoodadvisory.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "collingwood",
   "name": "Collingwood",
@@ -642,7 +643,7 @@
  },
  "commbank": {
   "careers_url": "https://www.commbank.com.au/about-us/careers.html",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "commbank",
   "name": "CommBank",
@@ -658,7 +659,7 @@
  },
  "commerzbank": {
   "careers_url": "https://www.commerzbank.com/careers/",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "commerzbank",
   "name": "Commerzbank",
@@ -671,7 +672,7 @@
   "system": "browser"
  },
  "compound-equity-group": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "not found",
   "id": "compound-equity-group",
   "name": "Compound Equity Group",
@@ -681,7 +682,7 @@
   "system": null
  },
  "connect-corporate-finance": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "not found",
   "id": "connect-corporate-finance",
   "name": "Connect Corporate Finance",
@@ -692,7 +693,7 @@
  },
  "cooper-parry": {
   "careers_url": "https://www.cooperparry.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "cooper-parry",
   "name": "Cooper Parry",
@@ -706,7 +707,7 @@
  },
  "credit-agricole": {
   "careers_url": "https://jobs.ca-cib.com/",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "credit-agricole",
   "name": "Crédit Agricole",
@@ -720,7 +721,7 @@
  },
  "crowe": {
   "careers_url": "https://www.crowe.com/uk/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "crowe",
   "name": "Crowe",
@@ -733,7 +734,7 @@
   "system": "browser"
  },
  "cusana-capital": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "not found",
   "id": "cusana-capital",
   "name": "Cusana Capital",
@@ -744,7 +745,7 @@
  },
  "cygnum-capital": {
   "careers_url": "https://www.cygnumcapital.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "cygnum-capital",
   "name": "Cygnum Capital",
@@ -758,7 +759,7 @@
  },
  "dc-advisory": {
   "careers_url": "https://www.dcadvisory.com/careers/",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "dc-advisory",
   "name": "DC Advisory",
@@ -771,7 +772,7 @@
   "system": "browser"
  },
  "dealglobe": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "not found",
   "id": "dealglobe",
   "name": "DealGlobe",
@@ -781,7 +782,7 @@
   "system": null
  },
  "deloitte": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "deloitte",
   "name": "Deloitte",
@@ -795,7 +796,7 @@
  },
  "deutsche-bank": {
   "careers_url": "https://careers.db.com/students-graduates/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "deutsche-bank",
   "name": "Deutsche Bank",
@@ -811,7 +812,7 @@
  },
  "eastdil-secured": {
   "careers_url": "https://www.eastdilsecured.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "eastdil-secured",
   "name": "Eastdil Secured",
@@ -825,7 +826,7 @@
  },
  "edgewater-strategy-group": {
   "careers_url": "https://www.edgewaterstrategy.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "edgewater-strategy-group",
   "name": "Edgewater Strategy Group",
@@ -836,7 +837,7 @@
  },
  "eqt": {
   "careers_url": "https://eqtgroup.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "eqt",
   "name": "EQT",
@@ -850,7 +851,7 @@
  },
  "equiteq": {
   "careers_url": "https://www.equiteq.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "equiteq",
   "name": "Equiteq",
@@ -864,7 +865,7 @@
  },
  "equitix": {
   "careers_url": "https://www.equitix.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "equitix",
   "name": "Equitix",
@@ -878,7 +879,7 @@
  },
  "ethical-capital-partners": {
   "careers_url": "https://www.ethicalcapitalpartners.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "ethical-capital-partners",
   "name": "Ethical Capital Partners",
@@ -892,7 +893,7 @@
  },
  "eurazeo": {
   "careers_url": "https://www.eurazeo.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "eurazeo",
   "name": "Eurazeo",
@@ -906,7 +907,7 @@
  },
  "evercore": {
   "careers_url": "https://www.evercore.com/careers/students-graduates/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "evercore",
   "name": "Evercore",
@@ -921,7 +922,7 @@
   "system": "oleeo"
  },
  "expedition-growth-capital": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "not found",
   "id": "expedition-growth-capital",
   "name": "Expedition Growth Capital",
@@ -931,7 +932,7 @@
   "system": null
  },
  "ey": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "ey",
   "name": "EY",
@@ -945,7 +946,7 @@
  },
  "fenchurch-advisory": {
   "careers_url": "https://www.fenchurchadvisory.com/careers",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "fenchurch-advisory",
   "name": "Fenchurch Advisory",
@@ -959,7 +960,7 @@
  },
  "forvis-mazars": {
   "careers_url": "https://careers-uk.forvismazars.com/jobs/early-careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "forvis-mazars",
   "name": "Forvis Mazars",
@@ -975,7 +976,7 @@
  },
  "frp-advisory": {
   "careers_url": "https://www.frpadvisory.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "frp-advisory",
   "name": "FRP Advisory",
@@ -989,7 +990,7 @@
  },
  "ft-partners": {
   "careers_url": "https://www.ftpartners.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "ft-partners",
   "name": "FT Partners",
@@ -1002,7 +1003,7 @@
   "system": "greenhouse"
  },
  "fti-consulting": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "fti-consulting",
   "name": "FTI Consulting",
@@ -1017,7 +1018,7 @@
   "system": "workday"
  },
  "galaxy": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "name guess",
   "id": "galaxy",
   "name": "Galaxy",
@@ -1029,10 +1030,12 @@
   "system": "greenhouse"
  },
  "general-atlantic": {
-  "checked": "2026-11-07",
-  "how": "name guess",
+  "careers_url": "https://www.generalatlantic.com/careers/",
+  "checked": "2026-12-01",
+  "how": "careers page",
   "id": "general-atlantic",
   "name": "General Atlantic",
+  "note": "",
   "params": {
    "board": "generalatlantic"
   },
@@ -1042,7 +1045,7 @@
  },
  "gerald-edelman": {
   "careers_url": "https://www.geraldedelman.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "gerald-edelman",
   "name": "Gerald Edelman",
@@ -1056,7 +1059,7 @@
  },
  "gleacher-shacklock": {
   "careers_url": "https://pwpartners.com/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "gleacher-shacklock",
   "name": "Gleacher Shacklock",
@@ -1069,7 +1072,7 @@
   "system": "browser"
  },
  "global-infrastructure-advisors": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "not found",
   "id": "global-infrastructure-advisors",
   "name": "Global Infrastructure Advisors",
@@ -1080,7 +1083,7 @@
  },
  "gneiss-energy": {
   "careers_url": "https://gneiss.energy/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "gneiss-energy",
   "name": "Gneiss Energy",
@@ -1094,7 +1097,7 @@
  },
  "goldman-sachs": {
   "careers_url": "https://higher.gs.com/campus",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "goldman-sachs",
   "name": "Goldman Sachs",
@@ -1109,7 +1112,7 @@
  },
  "goodbody": {
   "careers_url": "https://www.goodbody.ie/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "goodbody",
   "name": "Goodbody",
@@ -1123,7 +1126,7 @@
  },
  "gp-bullhound": {
   "careers_url": "https://www.gpbullhound.com/careers/",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "gp-bullhound",
   "name": "GP Bullhound",
@@ -1137,23 +1140,21 @@
  },
  "grant-thornton": {
   "careers_url": "https://www.grantthornton.co.uk/careers/early-careers-job-search/",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "grant-thornton",
   "name": "Grant Thornton",
-  "note": "",
+  "note": "no known hiring system found; reading the page in the browser",
   "params": {
-   "host": "ukgrantt.wd3.myworkdayjobs.com",
-   "site": "TraineeCareersGrantThornton",
-   "tenant": "ukgrantt"
+   "url": "https://www.grantthornton.co.uk/careers/early-careers-job-search/"
   },
   "sector": "Accounting and Audit",
   "segment": "IB",
-  "system": "workday"
+  "system": "browser"
  },
  "greenhill": {
   "careers_url": "https://www.mizuhogroup.com/emea/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "greenhill",
   "name": "Greenhill",
@@ -1167,7 +1168,7 @@
  },
  "guggenheim-partners": {
   "careers_url": "https://www.guggenheimpartners.com/careers",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "guggenheim-partners",
   "name": "Guggenheim Partners",
@@ -1183,7 +1184,7 @@
  },
  "hamilton-lane": {
   "careers_url": "https://www.hamiltonlane.com/en-us/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "hamilton-lane",
   "name": "Hamilton Lane",
@@ -1199,7 +1200,7 @@
  },
  "handelsbanken": {
   "careers_url": "https://www.handelsbanken.co.uk/en/about-us/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "handelsbanken",
   "name": "Handelsbanken",
@@ -1213,7 +1214,7 @@
  },
  "harbourvest": {
   "careers_url": "https://www.harbourvest.com/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "harbourvest",
   "name": "HarbourVest",
@@ -1228,7 +1229,7 @@
   "system": "workday"
  },
  "harris-williams": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "harris-williams",
   "name": "Harris Williams",
@@ -1244,7 +1245,7 @@
  },
  "hayfin-capital-management": {
   "careers_url": "https://www.hayfin.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "hayfin-capital-management",
   "name": "Hayfin Capital Management",
@@ -1258,13 +1259,13 @@
  },
  "headford-group": {
   "careers_url": "https://www.headfordgroup.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "headford-group",
   "name": "Headford Group",
   "note": "no known hiring system found; reading the page in the browser",
   "params": {
-   "url": "https://headfordgroup.com/"
+   "url": "https://www.headfordgroup.com/.well-known/sgcaptcha/?r=%2F&y=ipr:3.42.157.26:1796103689.197"
   },
   "sector": "Middle Market",
   "segment": "IB",
@@ -1272,7 +1273,7 @@
  },
  "heligan-group": {
   "careers_url": "https://www.heligangroup.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "heligan-group",
   "name": "Heligan Group",
@@ -1285,7 +1286,7 @@
   "system": "browser"
  },
  "hive-capital-advisory": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "not found",
   "id": "hive-capital-advisory",
   "name": "Hive Capital Advisory",
@@ -1296,7 +1297,7 @@
  },
  "houlihan-lokey": {
   "careers_url": "https://hl.com/careers/",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "houlihan-lokey",
   "name": "Houlihan Lokey",
@@ -1311,7 +1312,7 @@
   "system": "workday"
  },
  "howden": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "howden",
   "name": "Howden",
@@ -1327,7 +1328,7 @@
  },
  "hsbc": {
   "careers_url": "https://www.hsbc.com/careers/students-and-graduates",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "hsbc",
   "name": "HSBC",
@@ -1341,7 +1342,7 @@
  },
  "icg": {
   "careers_url": "https://www.icgam.com/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "icg",
   "name": "ICG",
@@ -1357,7 +1358,7 @@
  },
  "ik-partners": {
   "careers_url": "https://ikpartners.recruitee.com/",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "ik-partners",
   "name": "IK Partners",
@@ -1371,7 +1372,7 @@
  },
  "infrared-capital-partners": {
   "careers_url": "https://www.ircp.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "infrared-capital-partners",
   "name": "InfraRed Capital Partners",
@@ -1385,7 +1386,7 @@
  },
  "ing": {
   "careers_url": "https://careers.ing.com/",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "ing",
   "name": "ING",
@@ -1398,7 +1399,7 @@
   "system": "radancy"
  },
  "insurance-advisory-partners": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "not found",
   "id": "insurance-advisory-partners",
   "name": "Insurance Advisory Partners",
@@ -1409,7 +1410,7 @@
  },
  "interpath-advisory": {
   "careers_url": "https://interpath.com/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "interpath-advisory",
   "name": "Interpath Advisory",
@@ -1423,7 +1424,7 @@
  },
  "intriva": {
   "careers_url": "https://www.intriva.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "intriva",
   "name": "Intriva",
@@ -1437,7 +1438,7 @@
  },
  "investec": {
   "careers_url": "https://www.investec.com/en_gb/welcome-to-investec/Careers/graduates.html",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "investec",
   "name": "Investec",
@@ -1451,7 +1452,7 @@
  },
  "j-p-morgan": {
   "careers_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "j-p-morgan",
   "name": "J.P. Morgan",
@@ -1466,7 +1467,7 @@
  },
  "jefferies": {
   "careers_url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-016c915b0a67/candidate/jobboard/vacancy/2/adv/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "jefferies",
   "name": "Jefferies",
@@ -1484,7 +1485,7 @@
  },
  "kkr": {
   "careers_url": "https://www.kkr.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "kkr",
   "name": "KKR",
@@ -1498,7 +1499,7 @@
  },
  "kline-hill-partners": {
   "careers_url": "https://www.klinehill.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "kline-hill-partners",
   "name": "Kline Hill Partners",
@@ -1511,7 +1512,7 @@
   "system": "browser"
  },
  "kpmg": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "kpmg",
   "name": "KPMG",
@@ -1525,7 +1526,7 @@
  },
  "kr8-advisory": {
   "careers_url": "https://www.kr8advisory.com/careers",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "kr8-advisory",
   "name": "KR8 Advisory",
@@ -1539,7 +1540,7 @@
  },
  "kroll": {
   "careers_url": "https://careers.kroll.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "kroll",
   "name": "Kroll",
@@ -1553,7 +1554,7 @@
  },
  "lazard": {
   "careers_url": "https://www.lazard.com/careers/",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "lazard",
   "name": "Lazard",
@@ -1567,7 +1568,7 @@
   "system": "oracle"
  },
  "leerink-partners": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "leerink-partners",
   "name": "Leerink Partners",
@@ -1583,7 +1584,7 @@
  },
  "lgt-capital-partners": {
   "careers_url": "https://www.lgtcp.com/en/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "lgt-capital-partners",
   "name": "LGT Capital Partners",
@@ -1597,7 +1598,7 @@
  },
  "lincoln-international": {
   "careers_url": "https://www.lincolninternational.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "lincoln-international",
   "name": "Lincoln International",
@@ -1611,7 +1612,7 @@
  },
  "liontree": {
   "careers_url": "https://www.liontree.com/careers",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "liontree",
   "name": "LionTree",
@@ -1624,7 +1625,7 @@
   "system": "browser"
  },
  "lloyds-banking-group": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "lloyds-banking-group",
   "name": "Lloyds Banking Group",
@@ -1642,7 +1643,7 @@
   "system": "browser"
  },
  "loizou-and-co": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "not found",
   "id": "loizou-and-co",
   "name": "Loizou & Co",
@@ -1653,7 +1654,7 @@
  },
  "longspur-capital": {
   "careers_url": "https://longspur.com/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "longspur-capital",
   "name": "Longspur Capital",
@@ -1666,7 +1667,7 @@
   "system": "browser"
  },
  "macquarie-group": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "macquarie-group",
   "name": "Macquarie Group",
@@ -1681,7 +1682,7 @@
  },
  "mizuho": {
   "careers_url": "https://www.mizuhogroup.com/emea/careers/internship-programme",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "mizuho",
   "name": "Mizuho",
@@ -1694,7 +1695,7 @@
   "system": "browser"
  },
  "mki-global-partners": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "not found",
   "id": "mki-global-partners",
   "name": "MKI Global Partners",
@@ -1705,7 +1706,7 @@
  },
  "moelis-and-co": {
   "careers_url": "https://moelis-careers.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/jobboard/vacancy/2/adv/",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "moelis-and-co",
   "name": "Moelis & Co",
@@ -1719,7 +1720,7 @@
  },
  "moore-kingston-smith": {
   "careers_url": "https://www.mooreks.co.uk/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "moore-kingston-smith",
   "name": "Moore Kingston Smith",
@@ -1733,7 +1734,7 @@
  },
  "morgan-stanley": {
   "careers_url": "https://www.morganstanley.com/people-opportunities/students-graduates",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "morgan-stanley",
   "name": "Morgan Stanley",
@@ -1751,7 +1752,7 @@
  },
  "mufg": {
   "careers_url": "https://www.mufgemea.com/careers/graduates/",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "mufg",
   "name": "MUFG",
@@ -1764,7 +1765,7 @@
   "system": "browser"
  },
  "national-bank-of-canada": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "not found",
   "id": "national-bank-of-canada",
   "name": "National Bank of Canada",
@@ -1774,7 +1775,7 @@
   "system": null
  },
  "natixis": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "not found",
   "id": "natixis",
   "name": "Natixis",
@@ -1785,7 +1786,7 @@
  },
  "natwest-markets": {
   "careers_url": "https://jobs.natwestgroup.com/pages/early-careers",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "natwest-markets",
   "name": "NatWest Markets",
@@ -1799,7 +1800,7 @@
  },
  "nomura": {
   "careers_url": "https://www.nomura.com/europe/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "nomura",
   "name": "Nomura",
@@ -1817,7 +1818,7 @@
  },
  "nordic-capital": {
   "careers_url": "https://www.nordiccapital.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "nordic-capital",
   "name": "Nordic Capital",
@@ -1831,7 +1832,7 @@
  },
  "octopus-capital": {
   "careers_url": "https://octopusinvestments.com/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "octopus-capital",
   "name": "Octopus Capital",
@@ -1844,7 +1845,7 @@
   "system": "browser"
  },
  "opus-corporate-finance": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "not found",
   "id": "opus-corporate-finance",
   "name": "Opus Corporate Finance",
@@ -1855,7 +1856,7 @@
  },
  "pai-partners": {
   "careers_url": "https://www.paipartners.com/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "pai-partners",
   "name": "PAI Partners",
@@ -1869,7 +1870,7 @@
  },
  "panmure-liberum": {
   "careers_url": "https://www.panmureliberum.com/careers",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "panmure-liberum",
   "name": "Panmure Liberum",
@@ -1883,7 +1884,7 @@
  },
  "partners-group": {
   "careers_url": "https://www.partnersgroup.com/en/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "partners-group",
   "name": "Partners Group",
@@ -1897,7 +1898,7 @@
  },
  "pathway-capital-management": {
   "careers_url": "https://www.pathwaycapital.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "pathway-capital-management",
   "name": "Pathway Capital Management",
@@ -1910,7 +1911,7 @@
   "system": "browser"
  },
  "peel-hunt": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "peel-hunt",
   "name": "Peel Hunt",
@@ -1924,7 +1925,7 @@
  },
  "pemberton-asset-management": {
   "careers_url": "https://pembertonam.com/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "pemberton-asset-management",
   "name": "Pemberton Asset Management",
@@ -1938,7 +1939,7 @@
  },
  "perella-weinberg-partners": {
   "careers_url": "https://pwpartners.com/careers/",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "perella-weinberg-partners",
   "name": "Perella Weinberg Partners",
@@ -1952,7 +1953,7 @@
  },
  "pharus": {
   "careers_url": "https://www.pharus.co.uk/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "pharus",
   "name": "Pharus",
@@ -1965,7 +1966,7 @@
   "system": "browser"
  },
  "piper-sandler": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "piper-sandler",
   "name": "Piper Sandler",
@@ -1981,7 +1982,7 @@
  },
  "pjt-partners": {
   "careers_url": "https://www.pjtpartners.com/careers",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "pjt-partners",
   "name": "PJT Partners",
@@ -1997,7 +1998,7 @@
  },
  "pkf-smith-cooper": {
   "careers_url": "https://pkfsmithcooper.teamtailor.com/jobs",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "pkf-smith-cooper",
   "name": "PKF Smith Cooper",
@@ -2010,7 +2011,7 @@
   "system": "rss"
  },
  "pwc": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "pwc",
   "name": "PwC",
@@ -2024,7 +2025,7 @@
  },
  "qatalyst-partners": {
   "careers_url": "https://www.qatalyst.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "qatalyst-partners",
   "name": "Qatalyst Partners",
@@ -2038,7 +2039,7 @@
  },
  "quantuma": {
   "careers_url": "https://careers.k3advisorygroup.com/quantuma",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "quantuma",
   "name": "Quantuma",
@@ -2052,7 +2053,7 @@
  },
  "raine-group": {
   "careers_url": "https://raine.com/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "raine-group",
   "name": "Raine Group",
@@ -2066,7 +2067,7 @@
  },
  "raymond-james": {
   "careers_url": "https://www.raymondjames.com/careers",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "raymond-james",
   "name": "Raymond James",
@@ -2080,7 +2081,7 @@
  },
  "rbc-capital-markets": {
   "careers_url": "https://jobs.rbc.com/ca/en/students",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "rbc-capital-markets",
   "name": "RBC Capital Markets",
@@ -2095,7 +2096,7 @@
  },
  "rede-partners": {
   "careers_url": "https://www.rede-partners.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "rede-partners",
   "name": "Rede Partners",
@@ -2109,7 +2110,7 @@
  },
  "revaia": {
   "careers_url": "https://www.revaia.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "revaia",
   "name": "Revaia",
@@ -2122,7 +2123,7 @@
   "system": "browser"
  },
  "rothschild-and-co": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "rothschild-and-co",
   "name": "Rothschild & Co",
@@ -2140,7 +2141,7 @@
  },
  "rsm": {
   "careers_url": "https://www.rsmuk.com/careers/early-careers",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "rsm",
   "name": "RSM",
@@ -2154,7 +2155,7 @@
  },
  "sagard": {
   "careers_url": "https://www.sagard.com/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "sagard",
   "name": "Sagard",
@@ -2168,7 +2169,7 @@
  },
  "santander": {
   "careers_url": "https://www.santandercib.com/about-us/talent-culture/graduates-young-talent",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "santander",
   "name": "Santander",
@@ -2184,7 +2185,7 @@
  },
  "scotiabank": {
   "careers_url": "https://jobs.scotiabank.com/go/Students-&-Recent-Graduates/2298417/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "scotiabank",
   "name": "Scotiabank",
@@ -2197,7 +2198,7 @@
   "system": "successfactors"
  },
  "silverpeak": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "not found",
   "id": "silverpeak",
   "name": "Silverpeak",
@@ -2208,7 +2209,7 @@
  },
  "sixth-street": {
   "careers_url": "https://sixthstreet.com/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "sixth-street",
   "name": "Sixth Street",
@@ -2224,7 +2225,7 @@
  },
  "skagen-capital": {
   "careers_url": "https://www.skagencapital.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "skagen-capital",
   "name": "Skagen Capital",
@@ -2238,7 +2239,7 @@
  },
  "smbc": {
   "careers_url": "https://www.smbcgroup.com/emea/careers",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "smbc",
   "name": "SMBC",
@@ -2252,7 +2253,7 @@
  },
  "societe-generale": {
   "careers_url": "https://careers.societegenerale.com/en",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "societe-generale",
   "name": "Société Générale",
@@ -2266,7 +2267,7 @@
  },
  "standard-bank": {
   "careers_url": "https://www.standardbank.com/sbg/standard-bank-group/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "standard-bank",
   "name": "Standard Bank",
@@ -2280,7 +2281,7 @@
  },
  "standard-chartered": {
   "careers_url": "https://www.sc.com/graduates",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "standard-chartered",
   "name": "Standard Chartered",
@@ -2294,7 +2295,7 @@
  },
  "stephens": {
   "careers_url": "https://www.stephens.com/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "stephens",
   "name": "Stephens",
@@ -2308,7 +2309,7 @@
  },
  "stepstone-group": {
   "careers_url": "https://www.stepstonegroup.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "stepstone-group",
   "name": "StepStone Group",
@@ -2322,7 +2323,7 @@
  },
  "stifel": {
   "careers_url": "https://www.stifel.com/careers",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "stifel",
   "name": "Stifel",
@@ -2336,7 +2337,7 @@
  },
  "stj-advisors": {
   "careers_url": "https://www.stjadvisors.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "stj-advisors",
   "name": "STJ Advisors",
@@ -2349,7 +2350,7 @@
   "system": "browser"
  },
  "stout": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "stout",
   "name": "Stout",
@@ -2365,7 +2366,7 @@
  },
  "td-securities": {
   "careers_url": "https://careers.td.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "td-securities",
   "name": "TD Securities",
@@ -2380,7 +2381,7 @@
   "system": "workday"
  },
  "teneo": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "teneo",
   "name": "Teneo",
@@ -2394,13 +2395,13 @@
  },
  "tenzing": {
   "careers_url": "https://www.tenzing.pe/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "tenzing",
   "name": "Tenzing",
   "note": "no known hiring system found; reading the page in the browser",
   "params": {
-   "url": "https://tenzing.pe/careers/"
+   "url": "https://www.tenzing.pe/.well-known/sgcaptcha/?r=%2Fcareers&y=ipr:3.42.157.26:1796103724.291"
   },
   "sector": "Buy-Side",
   "segment": "PE",
@@ -2408,7 +2409,7 @@
  },
  "the-carlyle-group": {
   "careers_url": "https://www.carlyle.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "the-carlyle-group",
   "name": "The Carlyle Group",
@@ -2422,7 +2423,7 @@
  },
  "tikehau-capital": {
   "careers_url": "https://www.tikehaucapital.com/en/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "tikehau-capital",
   "name": "Tikehau Capital",
@@ -2436,7 +2437,7 @@
  },
  "triton": {
   "careers_url": "https://www.triton-partners.com/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "triton",
   "name": "Triton",
@@ -2452,7 +2453,7 @@
  },
  "ubs": {
   "careers_url": "https://www.ubs.com/global/en/careers/early-careers.html",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "ubs",
   "name": "UBS",
@@ -2466,7 +2467,7 @@
  },
  "venero-capital-advisors": {
   "careers_url": "https://www.venerocapitaladvisors.com/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "venero-capital-advisors",
   "name": "Venero Capital Advisors",
@@ -2480,7 +2481,7 @@
  },
  "warburg-pincus": {
   "careers_url": "https://warburgpincus.com/careers/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "warburg-pincus",
   "name": "Warburg Pincus",
@@ -2494,7 +2495,7 @@
  },
  "wells-fargo": {
   "careers_url": "https://www.wellsfargojobs.com/en/early-careers/",
-  "checked": "2026-11-07",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "wells-fargo",
   "name": "Wells Fargo",
@@ -2507,7 +2508,7 @@
   "system": "browser"
  },
  "william-blair": {
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "set by hand",
   "id": "william-blair",
   "name": "William Blair",
@@ -2521,7 +2522,7 @@
  },
  "zeus-capital": {
   "careers_url": "https://www.zeuscapital.co.uk/careers",
-  "checked": "2026-11-08",
+  "checked": "2026-12-01",
   "how": "careers page",
   "id": "zeus-capital",
   "name": "Zeus Capital",

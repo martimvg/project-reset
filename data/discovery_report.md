@@ -1,20 +1,20 @@
-# Discovery report (2026-11-08)
+# Discovery report (2026-12-01)
 
 182 companies. 163 have a source; 19 still need a careers link.
 
 | Hiring system | Companies |
 | --- | --- |
 | browser | 108 |
-| workday | 26 |
+| workday | 25 |
 | none | 19 |
 | greenhouse | 6 |
+| oracle | 3 |
 | oleeo | 3 |
 | rss | 3 |
 | avature | 2 |
 | phenom | 2 |
 | bamboohr | 2 |
 | radancy | 2 |
-| oracle | 2 |
 | personio | 1 |
 | recruitee | 1 |
 | workable | 1 |
@@ -54,7 +54,7 @@
 - Access Capital Partners: https://www.access-capital-partners.com/careers no known hiring system found; reading the page in the browser
 - AIB: https://aib.ie/careers no known hiring system found; reading the page in the browser
 - Alantra: https://www.alantra.com/careers/ no known hiring system found; reading the page in the browser
-- Allia C&C: https://allia.org.uk/ no known hiring system found; reading the page in the browser
+- Allia C&C: https://www.allia.org.uk/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.26:1796103340.868 no known hiring system found; reading the page in the browser
 - Alvarez & Marsal: https://www.alvarezandmarsal.com/careers no known hiring system found; reading the page in the browser
 - Ardea Partners: https://www.ardeapartners.com/ no known hiring system found; reading the page in the browser
 - Ares Management: https://www.aresmgmt.com/careers no known hiring system found; reading the page in the browser
@@ -71,7 +71,6 @@
 - BNP Paribas: https://group.bnpparibas/en/careers/all-job-offers no known hiring system found; reading the page in the browser
 - Bregal Milestone: https://www.bregalmilestone.com/ no known hiring system found; reading the page in the browser
 - BTIG: https://www.btig.com/careers/ no known hiring system found; reading the page in the browser
-- Campbell Lutyens: https://campbell-lutyens.com/careers no known hiring system found; reading the page in the browser
 - Canaccord Genuity: https://www.canaccordgenuity.com/careers/ no known hiring system found; reading the page in the browser
 - Capital D: https://capitald.com/ no known hiring system found; reading the page in the browser
 - CapVest: https://www.capvest.com/careers no known hiring system found; reading the page in the browser
@@ -102,10 +101,11 @@
 - Goldman Sachs: https://higher.gs.com/results?EXPERIENCE_LEVEL=Campus&LOCATION=London set by hand from the careers-page probe (2026-11-08)
 - Goodbody: https://www.goodbody.ie/about-us/careers/ no known hiring system found; reading the page in the browser
 - GP Bullhound: https://www.gpbullhound.com/careers/ no known hiring system found; reading the page in the browser
+- Grant Thornton: https://www.grantthornton.co.uk/careers/early-careers-job-search/ no known hiring system found; reading the page in the browser
 - Greenhill: https://www.mizuhogroup.com/emea/careers no known hiring system found; reading the page in the browser
 - Handelsbanken: https://www.handelsbanken.co.uk/en/about-us/careers no known hiring system found; reading the page in the browser
 - Hayfin Capital Management: https://www.hayfin.com/careers no known hiring system found; reading the page in the browser
-- Headford Group: https://headfordgroup.com/ no known hiring system found; reading the page in the browser
+- Headford Group: https://www.headfordgroup.com/.well-known/sgcaptcha/?r=%2F&y=ipr:3.42.157.26:1796103689.197 no known hiring system found; reading the page in the browser
 - Heligan Group: https://heligangroup.com/careers no known hiring system found; reading the page in the browser
 - HSBC: https://www.hsbc.com/careers/students-and-graduates no known hiring system found; reading the page in the browser
 - InfraRed Capital Partners: https://www.ircp.com/talent/ no known hiring system found; reading the page in the browser
@@ -149,7 +149,7 @@
 - StepStone Group: https://www.stepstonegroup.com/ no known hiring system found; reading the page in the browser
 - STJ Advisors: https://www.stjadvisors.com/careers no known hiring system found; reading the page in the browser
 - Teneo: https://www.teneo.com/careers/open-positions/ set by hand from the careers-page probe (2026-11-08)
-- Tenzing: https://tenzing.pe/careers/ no known hiring system found; reading the page in the browser
+- Tenzing: https://www.tenzing.pe/.well-known/sgcaptcha/?r=%2Fcareers&y=ipr:3.42.157.26:1796103724.291 no known hiring system found; reading the page in the browser
 - The Carlyle Group: https://www.carlyle.com/careers no known hiring system found; reading the page in the browser
 - Tikehau Capital: https://www.tikehaucapital.com/en/careers no known hiring system found; reading the page in the browser
 - UBS: https://www.ubs.com/global/en/careers/search-jobs.html set by hand from the careers-page probe (2026-11-08)
