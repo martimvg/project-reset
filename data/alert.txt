@@ -1,0 +1,11 @@
+## Check at 2026-12-04T15:19:20+00:00
+
+- Sources read: 69 of 101
+- Open entry-level London roles: 47
+- New this run: 0
+- Sources broken (3+ failures in a row): 33
+
+### Newly broken sources
+
+- Cygnum Capital (bamboohr): httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://cygcap.bamboohr.com/login.php'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
