@@ -857,6 +857,7 @@
   "url": "https://moelis-careers.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/508-2027-Investment-Banking-Spring-Insight-London/en-GB"
  },
  "j-9d62214e9ebca0": {
+  "closed_on": "2026-12-04",
   "company": "Crédit Agricole",
   "company_id": "credit-agricole",
   "first_seen": "2026-12-04T03:39:24+00:00",
@@ -867,7 +868,7 @@
   "programme": "Summer Internship",
   "sector": "Middle Market",
   "segment": "IB",
-  "status": "open",
+  "status": "closed",
   "system": "browser",
   "title": "Summer Analyst - Corporate and Leveraged Finance, Financial Sponsors Group",
   "url": "https://jobs.ca-cib.com/offre-de-emploi/emploi-summer-analyst-corporate-and-leveraged-finance-financial-sponsors-group_118003.aspx"
