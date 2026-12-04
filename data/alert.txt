@@ -1,0 +1,11 @@
+## Check at 2026-12-04T05:02:45+00:00
+
+- Sources read: 70 of 100
+- Open entry-level London roles: 48
+- New this run: 0
+- Sources broken (3+ failures in a row): 32
+
+### Newly broken sources
+
+- Harris Williams (workday): httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://pnc.wd5.myworkdayjobs.com/wday/cxs/pnc/HarrisWilliams/jobs'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
