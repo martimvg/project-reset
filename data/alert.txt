@@ -1,0 +1,10 @@
+## Check at 2026-12-24T14:36:51+00:00
+
+- Sources read: 65 of 97
+- Open entry-level London roles: 46
+- New this run: 0
+- Sources broken (3+ failures in a row): 32
+
+### Newly broken sources
+
+- J.P. Morgan (oracle): httpx.HTTPStatusError: Redirect response '302 Moved Temporarily' for url 'https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs%3BsiteNumber%3DCX_1001%2CfacetsList%3DNONE%2Climit%3D100%2Coffset%
