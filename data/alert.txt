@@ -1,10 +1,12 @@
-## Check at 2026-12-24T14:36:51+00:00
+## Check at 2026-12-24T20:16:08+00:00
 
-- Sources read: 65 of 97
+- Sources read: 68 of 100
 - Open entry-level London roles: 46
 - New this run: 0
-- Sources broken (3+ failures in a row): 32
+- Sources broken (3+ failures in a row): 33
 
 ### Newly broken sources
 
-- J.P. Morgan (oracle): httpx.HTTPStatusError: Redirect response '302 Moved Temporarily' for url 'https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs%3BsiteNumber%3DCX_1001%2CfacetsList%3DNONE%2Climit%3D100%2Coffset%
+- Raymond James (browser): playwright._impl._errors.Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.raymondjames.com/careers
+Call log:
+  - navigating to "https://www.raymondjames.com/careers", waiting until "domcontentloaded"
