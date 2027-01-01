@@ -82,6 +82,22 @@
   "title": "2027 Brazil Investment Banking Internship Program",
   "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/14454-2027-Brazil-Investment-Banking-Internship-Program/en-GB"
  },
+ "j-07b8d2217c666c": {
+  "company": "Morgan Stanley",
+  "company_id": "morgan-stanley",
+  "first_seen": "2027-01-01T15:32:12+00:00",
+  "last_seen": "2027-01-01",
+  "location": "Not stated",
+  "location_checked": false,
+  "posted": "",
+  "programme": "Summer Internship",
+  "sector": "Bulge Bracket",
+  "segment": "IB",
+  "status": "open",
+  "system": "browser",
+  "title": "2028 Investment Banking Summer Analyst Program (United States)",
+  "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22573-2028-Investment-Banking-Summer-Analyst-Program-United-States/en-GB"
+ },
  "j-09c00b740f8727": {
   "company": "Forvis Mazars",
   "company_id": "forvis-mazars",
@@ -428,6 +444,7 @@
   "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22272-2027-Investment-Management-Summer-Analyst-Programme-Office-of-the-COO-London/en-GB"
  },
  "j-3dbe52b5e3f33c": {
+  "closed_on": "2027-01-01",
   "company": "Stifel",
   "company_id": "stifel",
   "first_seen": "2026-12-01T19:40:40+00:00",
@@ -438,7 +455,7 @@
   "programme": "Summer Internship",
   "sector": "Middle Market",
   "segment": "IB",
-  "status": "open",
+  "status": "closed",
   "system": "icims",
   "title": "Title 1919 Internship – Investment Team",
   "url": "https://careers-stifel.icims.com/jobs/12170/1919-internship-%e2%80%93-investment-team/job?in_iframe=1"
@@ -461,6 +478,7 @@
   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6638"
  },
  "j-424755a40c0657": {
+  "closed_on": "2027-01-01",
   "company": "Stifel",
   "company_id": "stifel",
   "first_seen": "2026-11-07T23:36:45+00:00",
@@ -471,7 +489,7 @@
   "programme": "Summer Internship",
   "sector": "Middle Market",
   "segment": "IB",
-  "status": "open",
+  "status": "closed",
   "system": "icims",
   "title": "Title Venture Banking Credit Analyst (Summer 2027 Start)",
   "url": "https://careers-stifel.icims.com/jobs/9903/venture-banking-credit-analyst-%28summer-2027-start%29/job?in_iframe=1"
@@ -692,6 +710,7 @@
   "url": "https://www.sc.com/en/global-careers/our-employee-stories/pearl-chandra/"
  },
  "j-61a0c74107a4b3": {
+  "closed_on": "2027-01-01",
   "company": "Stifel",
   "company_id": "stifel",
   "first_seen": "2026-11-25T20:46:58+00:00",
@@ -702,7 +721,7 @@
   "programme": "Summer Internship",
   "sector": "Middle Market",
   "segment": "IB",
-  "status": "open",
+  "status": "closed",
   "system": "icims",
   "title": "Title 1919 Internship – Investment Processes and Project Management",
   "url": "https://careers-stifel.icims.com/jobs/11576/1919-internship-%e2%80%93-investment-processes-and-project-management/job?in_iframe=1"
@@ -1172,6 +1191,7 @@
   "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1928-2027-Private-Credit-Investment-Summer-Internship-Programme-London/en-GB"
  },
  "j-b630039de53122": {
+  "closed_on": "2027-01-01",
   "company": "Stifel",
   "company_id": "stifel",
   "first_seen": "2026-11-07T23:36:45+00:00",
@@ -1182,7 +1202,7 @@
   "programme": "Summer Internship",
   "sector": "Middle Market",
   "segment": "IB",
-  "status": "open",
+  "status": "closed",
   "system": "icims",
   "title": "Title Venture Banking Credit Analyst (Summer 2027 Start)",
   "url": "https://careers-stifel.icims.com/jobs/9902/venture-banking-credit-analyst-%28summer-2027-start%29/job?in_iframe=1"
