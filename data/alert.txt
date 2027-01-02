@@ -1,0 +1,16 @@
+## Check at 2027-01-02T04:58:31+00:00
+
+- Sources read: 64 of 95
+- Open entry-level London roles: 54
+- New this run: 1
+- Sources broken (3+ failures in a row): 32
+
+### New roles
+
+- **Morgan Stanley**: [2028 Public Finance Summer Analyst Program (United States)](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22704-2028-Public-Finance-Summer-Analyst-Program-United-States/en-GB)
+
+### Newly broken sources
+
+- Campbell Lutyens (browser): playwright._impl._errors.Error: Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.campbell-lutyens.com/careers
+Call log:
+  - navigating to "https://www.campbell-lutyens.com/careers", waiting until "domcontentloaded"

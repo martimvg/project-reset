@@ -3,8 +3,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T21:50:03+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -12,8 +12,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T21:50:03+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -21,8 +21,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T21:50:03+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -30,8 +30,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T21:50:03+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -46,7 +46,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 148,
   "system": "greenhouse"
  },
@@ -54,8 +54,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T21:50:03+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -63,8 +63,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T21:50:03+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -72,17 +72,17 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T21:50:03+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
  "ardian": {
   "entry_level_found": 1,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 547,
+  "failures": 548,
   "last_ok": "2026-11-15",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 64,
   "system": "workday"
  },
@@ -90,8 +90,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T21:50:03+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -105,8 +105,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T21:50:03+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -114,8 +114,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T21:50:03+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -123,8 +123,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T21:50:03+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -132,8 +132,8 @@
   "entry_level_found": 1,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T21:50:03+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 2,
   "system": "browser"
  },
@@ -141,8 +141,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T21:50:03+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -150,26 +150,26 @@
   "entry_level_found": 10,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T21:50:03+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 42,
   "system": "browser"
  },
  "barclays": {
   "entry_level_found": 1,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 542,
+  "failures": 543,
   "last_ok": "2026-11-16",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 407,
   "system": "workday"
  },
  "bbva": {
   "entry_level_found": 0,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://bbva.wd3.myworkdayjobs.com/wday/cxs/bbva/BBVA/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 542,
+  "failures": 543,
   "last_ok": "2026-11-16",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 156,
   "system": "workday"
  },
@@ -200,9 +200,9 @@
  "berenberg": {
   "entry_level_found": 1,
   "error": "robots.txt asks tools not to read this page",
-  "failures": 720,
+  "failures": 721,
   "last_ok": "2026-11-08",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 1,
   "system": "avature"
  },
@@ -229,7 +229,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 58,
   "system": "phenom"
  },
@@ -256,7 +256,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 210,
   "system": "greenhouse"
  },
@@ -272,9 +272,9 @@
  "campbell-lutyens": {
   "entry_level_found": 0,
   "error": "playwright._impl._errors.Error: Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.campbell-lutyens.com/careers\nCall log:\n  - navigating to \"https://www.campbell-lutyens.com/careers\", waiting until \"domcontentloaded\"",
-  "failures": 2,
+  "failures": 3,
   "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T21:50:03+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 45,
   "system": "browser"
  },
@@ -326,9 +326,9 @@
  "cibc": {
   "entry_level_found": 0,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cibc.wd3.myworkdayjobs.com/wday/cxs/cibc/campus/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 542,
+  "failures": 543,
   "last_ok": "2026-11-16",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 18,
   "system": "workday"
  },
@@ -344,18 +344,18 @@
  "citi": {
   "entry_level_found": 9,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 542,
+  "failures": 543,
   "last_ok": "2026-11-16",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 1156,
   "system": "workday"
  },
  "citic-clsa": {
   "entry_level_found": 0,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://citicclsa.wd3.myworkdayjobs.com/wday/cxs/citicclsa/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 542,
+  "failures": 543,
   "last_ok": "2026-11-16",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 243,
   "system": "workday"
  },
@@ -373,7 +373,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 6,
   "system": "personio"
  },
@@ -390,17 +390,17 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T21:50:03+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
  "commbank": {
   "entry_level_found": 0,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cba.wd3.myworkdayjobs.com/wday/cxs/cba/CommBank_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 542,
+  "failures": 543,
   "last_ok": "2026-11-16",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 110,
   "system": "workday"
  },
@@ -408,8 +408,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T21:50:03+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -432,8 +432,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T21:50:03+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -441,8 +441,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T21:50:03+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -467,9 +467,9 @@
  "cygnum-capital": {
   "entry_level_found": 0,
   "error": "httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://cygcap.bamboohr.com/login.php'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401",
-  "failures": 175,
+  "failures": 176,
   "last_ok": "2026-12-04",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "bamboohr"
  },
@@ -503,9 +503,9 @@
  "deutsche-bank": {
   "entry_level_found": 0,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 542,
+  "failures": 543,
   "last_ok": "2026-11-16",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 551,
   "system": "workday"
  },
@@ -513,8 +513,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -522,8 +522,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -531,8 +531,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -558,8 +558,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -568,7 +568,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 4,
   "system": "oleeo"
  },
@@ -582,8 +582,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -599,8 +599,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -609,7 +609,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 95,
   "system": "workday"
  },
@@ -627,7 +627,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 24,
   "system": "greenhouse"
  },
@@ -636,7 +636,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 197,
   "system": "workday"
  },
@@ -645,7 +645,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 2,
   "system": "greenhouse"
  },
@@ -654,7 +654,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 13,
   "system": "greenhouse"
  },
@@ -671,8 +671,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -686,8 +686,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -721,9 +721,9 @@
  "grant-thornton": {
   "entry_level_found": 0,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ukgrantt.wd3.myworkdayjobs.com/wday/cxs/ukgrantt/TraineeCareersGrantThornton/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 5,
+  "failures": 6,
   "last_ok": "2026-12-31",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 5,
   "system": "workday"
  },
@@ -739,9 +739,9 @@
  "guggenheim-partners": {
   "entry_level_found": 0,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://guggenheiminvestment.wd5.myworkdayjobs.com/wday/cxs/guggenheiminvestment/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 542,
+  "failures": 543,
   "last_ok": "2026-11-16",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 22,
   "system": "workday"
  },
@@ -750,7 +750,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 55,
   "system": "workday"
  },
@@ -766,18 +766,18 @@
  "harbourvest": {
   "entry_level_found": 0,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://harbourvest.wd5.myworkdayjobs.com/wday/cxs/harbourvest/HVP/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 542,
+  "failures": 543,
   "last_ok": "2026-11-16",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 62,
   "system": "workday"
  },
  "harris-williams": {
   "entry_level_found": 0,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://pnc.wd5.myworkdayjobs.com/wday/cxs/pnc/HarrisWilliams/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 23,
+  "failures": 24,
   "last_ok": "2026-12-27",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 6,
   "system": "workday"
  },
@@ -817,18 +817,18 @@
  "houlihan-lokey": {
   "entry_level_found": 1,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://hl.wd1.myworkdayjobs.com/wday/cxs/hl/Campus/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 542,
+  "failures": 543,
   "last_ok": "2026-11-16",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 51,
   "system": "workday"
  },
  "howden": {
   "entry_level_found": 1,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://hyperiongrp.wd3.myworkdayjobs.com/wday/cxs/hyperiongrp/hyperion_external/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 542,
+  "failures": 543,
   "last_ok": "2026-11-16",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 294,
   "system": "workday"
  },
@@ -844,9 +844,9 @@
  "icg": {
   "entry_level_found": 0,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://icg.wd3.myworkdayjobs.com/wday/cxs/icg/external_careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 542,
+  "failures": 543,
   "last_ok": "2026-11-16",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 16,
   "system": "workday"
  },
@@ -855,7 +855,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 1,
   "system": "recruitee"
  },
@@ -870,8 +870,8 @@
  },
  "ing": {
   "error": "robots.txt asks tools not to read this page",
-  "failures": 737,
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "failures": 738,
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "system": "radancy"
  },
  "insurance-advisory-partners": {
@@ -888,7 +888,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 76,
   "system": "workable"
  },
@@ -915,8 +915,8 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
-  "postings_read": 1974,
+  "last_tried": "2027-01-02T04:58:31+00:00",
+  "postings_read": 1975,
   "system": "oracle"
  },
  "jefferies": {
@@ -957,16 +957,16 @@
  },
  "kr8-advisory": {
   "error": "playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at https://www.kr8advisory.com/careers\nCall log:\n  - navigating to \"https://www.kr8advisory.com/careers\", waiting until \"domcontentloaded\"",
-  "failures": 256,
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "failures": 257,
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "system": "browser"
  },
  "kroll": {
   "entry_level_found": 0,
   "error": "httpx.HTTPStatusError: Client error '404 Not Found' for url 'https://careers.kroll.com/en/search-jobs/intern'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
-  "failures": 717,
+  "failures": 718,
   "last_ok": "2026-11-08",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "radancy"
  },
@@ -975,16 +975,16 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 45,
   "system": "oracle"
  },
  "leerink-partners": {
   "entry_level_found": 0,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://leerink.wd5.myworkdayjobs.com/wday/cxs/leerink/leerinkpartners/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 115,
+  "failures": 116,
   "last_ok": "2026-12-07",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 8,
   "system": "workday"
  },
@@ -992,8 +992,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -1001,8 +1001,8 @@
   "entry_level_found": 1,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 1,
   "system": "browser"
  },
@@ -1010,8 +1010,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -1019,8 +1019,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 1,
   "system": "browser"
  },
@@ -1034,8 +1034,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -1044,7 +1044,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "avature"
  },
@@ -1052,8 +1052,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -1071,7 +1071,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 11,
   "system": "oleeo"
  },
@@ -1079,17 +1079,17 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
  "morgan-stanley": {
-  "entry_level_found": 1,
+  "entry_level_found": 2,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 61,
   "system": "browser"
  },
@@ -1097,8 +1097,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -1124,8 +1124,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -1133,8 +1133,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 16,
   "system": "browser"
  },
@@ -1142,8 +1142,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -1151,8 +1151,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -1170,7 +1170,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 2,
   "system": "bamboohr"
  },
@@ -1197,7 +1197,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 1,
   "system": "rss"
  },
@@ -1206,7 +1206,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 2,
   "system": "ashby"
  },
@@ -1231,18 +1231,18 @@
  "piper-sandler": {
   "entry_level_found": 0,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://pipersandler.wd501.myworkdayjobs.com/wday/cxs/pipersandler/Piper_Sandler_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 519,
+  "failures": 520,
   "last_ok": "2026-11-17",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 44,
   "system": "workday"
  },
  "pjt-partners": {
   "entry_level_found": 0,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://pjtpartners.wd1.myworkdayjobs.com/wday/cxs/pjtpartners/Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 508,
+  "failures": 509,
   "last_ok": "2026-11-17",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 52,
   "system": "workday"
  },
@@ -1251,7 +1251,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 14,
   "system": "rss"
  },
@@ -1275,8 +1275,8 @@
  },
  "quantuma": {
   "error": "xml.etree.ElementTree.ParseError: mismatched tag: line 32, column 4",
-  "failures": 721,
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "failures": 722,
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "system": "rss"
  },
  "raine-group": {
@@ -1302,7 +1302,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 68,
   "system": "phenom"
  },
@@ -1338,7 +1338,7 @@
   "error": "",
   "failures": 0,
   "last_ok": "2027-01-02",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "oleeo"
  },
@@ -1352,34 +1352,34 @@
  },
  "sagard": {
   "error": "httpx.HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/portagecareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
-  "failures": 721,
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "failures": 722,
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "system": "greenhouse"
  },
  "santander": {
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
  "scotiabank": {
   "entry_level_found": 0,
   "error": "robots.txt asks tools not to read this page",
-  "failures": 721,
+  "failures": 722,
   "last_ok": "2026-11-08",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "successfactors"
  },
  "sixth-street": {
   "entry_level_found": 0,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://sixthstreet.wd1.myworkdayjobs.com/wday/cxs/sixthstreet/sixthstreetcareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 115,
+  "failures": 116,
   "last_ok": "2026-12-07",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 15,
   "system": "workday"
  },
@@ -1450,8 +1450,8 @@
   "entry_level_found": 0,
   "error": "",
   "failures": 0,
-  "last_ok": "2027-01-01",
-  "last_tried": "2027-01-01T15:32:12+00:00",
+  "last_ok": "2027-01-02",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 0,
   "system": "browser"
  },
@@ -1467,18 +1467,18 @@
  "stout": {
   "entry_level_found": 1,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://stout.wd5.myworkdayjobs.com/wday/cxs/stout/Stout-Student-Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 165,
+  "failures": 166,
   "last_ok": "2026-12-04",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 4,
   "system": "workday"
  },
  "td-securities": {
   "entry_level_found": 0,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://td.wd3.myworkdayjobs.com/wday/cxs/td/TD_Bank_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 542,
+  "failures": 543,
   "last_ok": "2026-11-16",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 729,
   "system": "workday"
  },
@@ -1521,9 +1521,9 @@
  "triton": {
   "entry_level_found": 0,
   "error": "httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://tritonpartners.wd3.myworkdayjobs.com/wday/cxs/tritonpartners/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "failures": 542,
+  "failures": 543,
   "last_ok": "2026-11-16",
-  "last_tried": "2027-01-02T01:06:25+00:00",
+  "last_tried": "2027-01-02T04:58:31+00:00",
   "postings_read": 6,
   "system": "workday"
  },
